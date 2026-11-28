@@ -12,6 +12,7 @@ namespace C__Advanced.Reflection
         public void Type()
         {
             Type type = typeof(Customer);
+            Customer customer = new Customer();
 
             var members = type.GetMembers(
                 BindingFlags.Public |
@@ -23,6 +24,11 @@ namespace C__Advanced.Reflection
             foreach (var member in members)
             {
                 Console.WriteLine($"{member.MemberType} - {member.Name}");
+            }
+            var properties = type.GetProperties();
+            foreach (var property in properties)
+            {
+                Console.WriteLine($"property {property.Name} has value {property.GetValue(customer)}");
             }
         }
     }
