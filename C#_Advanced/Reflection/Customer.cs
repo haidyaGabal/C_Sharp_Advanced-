@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.ComponentModel.DataAnnotations;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
@@ -8,7 +9,9 @@ namespace C__Advanced.Reflection
 {
     public class Customer : BaseEntity
     {
+        [Required]  //add Attributes
         public string Name { get; set; }
+        [Required] //Attributes
         public string Email { get; set; }
         public int Age { get; set; }
         public decimal CreditLimit { get; set; }
@@ -41,6 +44,7 @@ namespace C__Advanced.Reflection
             return Age >= 18 ? "Adult" : "Minor";
         }
 
+        [Obsolete] //Attributes
         private void ValidateEmail()
         {
             Console.WriteLine("Validating email...");
