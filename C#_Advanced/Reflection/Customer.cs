@@ -1,4 +1,5 @@
-﻿using System;
+﻿using C__Advanced.Reflection.Attributes;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel.DataAnnotations;
 using System.Linq;
@@ -11,8 +12,9 @@ namespace C__Advanced.Reflection
     {
         [Required]  //add Attributes
         public string Name { get; set; }
-        [Required] //Attributes
+        [IsRequired] ///add Custom Attributes
         public string Email { get; set; }
+        [InRange(20,50)] //add Custom Attributes
         public int Age { get; set; }
         public decimal CreditLimit { get; set; }
         public bool IsVerified { get; set; }
