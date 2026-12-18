@@ -1,6 +1,10 @@
 # 🚀 C# Advanced Concepts
 
-\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&height=180&color=0:512BD4,50:68217A,100:0EA5E9&text=C%23%20Advanced&fontSize=45&fontColor=ffffff&fontAlignY=40&desc=Advanced%20Programming%20Concepts&descAlignY=65](https://capsule-render.vercel.app/api?type=waving\&height=180\&color=0:512BD4,50:68217A,100:0EA5E9\&text=C%23%20Advanced\&fontSize=45\&fontColor=ffffff\&fontAlignY=40\&desc=Advanced%20Programming%20Concepts\&descAlignY=65)" alt="C# Advanced Banner" /> \</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=512BD4&text=C%23%20Advanced&fontSize=45&fontColor=ffffff&fontAlignY=40&desc=Advanced%20Programming%20Concepts&descAlignY=65" alt="C# Advanced Banner" />
+</p>
+
 
 ## 📌 About
 
